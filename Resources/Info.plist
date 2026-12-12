@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>de</string>
+    <key>CFBundleDisplayName</key>
+    <string>PictureSort</string>
+    <key>CFBundleExecutable</key>
+    <string>PictureSort</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleIdentifier</key>
+    <string>app.picturesort.PictureSort</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>PictureSort</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.photography</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSRemovableVolumesUsageDescription</key>
+    <string>PictureSort liest Fotos von deiner SD-Karte.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>PictureSort importiert deine Fotos auf Wunsch in die Fotos-Mediathek und legt dort ein Album an.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>PictureSort importiert deine Fotos auf Wunsch in die Fotos-Mediathek.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>PictureSort wandelt eingegebene Orte in GPS-Koordinaten um.</string>
+</dict>
+</plist>
