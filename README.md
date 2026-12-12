@@ -14,8 +14,8 @@ Voraussetzungen: macOS 26 (Tahoe) und Xcode 26 oder neuer. Die Command Line Tool
 nicht, weil SwiftUI- und FoundationModels-Makros die Compiler-Plugins aus Xcode brauchen.
 
 ```bash
-git clone https://github.com/MichaelLudwig01/PictureSort.git
-cd PictureSort
+git clone https://github.com/MichaelLudwig01/picture-sort.git
+cd picture-sort
 ./build-app.sh --open
 ```
 
